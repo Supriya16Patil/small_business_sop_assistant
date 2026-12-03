@@ -1,0 +1,7 @@
+streamlit
+google-genai
+pydantic
+faiss-cpu
+sentence-transformers
+pandas
+python-dotenv
