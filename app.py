@@ -180,7 +180,7 @@ def ask_sop_assistant(
         return result, [], latency_ms
 
     context_lines = [
-        f"} | SIMILARITY: {item['score']}]\n{item['text']}"
+        f" | SIMILARITY: {item['score']}]\n{item['text']}"
         for item in retrieved
     ]
     context_block = "\n\n---\n\n".join(context_lines)
